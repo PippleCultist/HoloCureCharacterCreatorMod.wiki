@@ -372,3 +372,139 @@ Stacks input is how many stacks of the buff it will apply
 
 Timer input is how long the buff will last
 
+# Buff Data
+
+<img width="405" height="51" alt="BuffData" src="https://github.com/user-attachments/assets/384def02-934a-420a-8cd6-6d8493b1f4d7" />
+
+## Input
+
+Max Stacks Override input will set the max stacks of the buff data to be the input integer
+
+## Output
+
+By clicking on the blue box, you can select which buff data the node will output. You can only choose buff data if you've added that data in the buff data menu
+
+# Collision Circle List
+
+<img width="210" height="134" alt="CollisionCircleList" src="https://github.com/user-attachments/assets/90f31eb3-a25d-4bda-80ca-db49ed36524b" />
+
+## Input
+
+X input is the x coordinate of where the circle starts
+
+Y input is the y coordinate of where the circle starts
+
+Radius input is the radius of the circle
+
+Object Index input is the Gamemaker Object Index that the collision circle will include. You can get this from the Asset Get Index node
+
+If Ordered input is true, then the output list will be ordered with the closest result first
+
+DS List input will have the results of the collision set in this list
+
+## Output
+
+DS List output will contain all of the instances that are within radius of the x,y coordinate specified that match the object index
+
+# DS List Create
+
+<img width="124" height="50" alt="DSListCreate" src="https://github.com/user-attachments/assets/74def3c2-f249-484f-b297-2f050c530c79" />
+
+Creates a new list
+
+# DS List Get
+
+<img width="205" height="70" alt="DSListGet" src="https://github.com/user-attachments/assets/f4803cff-9094-4bdf-8eed-e4c2bf37258b" />
+
+Gets an element from the input DS List at the input integer index
+
+# DS List Size
+
+<img width="214" height="51" alt="DSListSize" src="https://github.com/user-attachments/assets/3dc0c6ab-918b-4e15-bf8c-6b732bade0c0" />
+
+Gets the size of the input DS List
+
+# DS List Clear
+
+<img width="192" height="69" alt="DSListClear" src="https://github.com/user-attachments/assets/b4b6bd22-b600-45fa-81da-f7255c5a39ea" />
+
+Clears the input DS List
+
+# DS List Destroy
+
+<img width="195" height="69" alt="DSListDestroy" src="https://github.com/user-attachments/assets/6a2bdee1-97ca-4a18-8fcf-1d77a16e2190" />
+
+Destroys the input DS List. Note: You shouldn't use the input list after destroying it because that would cause undefined behavior. Create a new one instead
+
+# DS Map Get
+
+<img width="202" height="69" alt="DSMapGet" src="https://github.com/user-attachments/assets/732f3839-9555-40c1-ae9c-6a27cb2651e1" />
+
+Gets the value assigned to the input key from the input DS Map
+
+# DS Map Keys To Array
+
+<img width="200" height="44" alt="DSMapKeysToArray" src="https://github.com/user-attachments/assets/053ba27f-9716-4869-acf7-b0084042d430" />
+
+Puts all the keys in the input DS Map into the output array
+
+# Array Create
+
+<img width="109" height="49" alt="ArrayCreate" src="https://github.com/user-attachments/assets/0cf09956-2bf9-4843-912e-d72f52208d1a" />
+
+Creates a new array
+
+# Array Get
+
+<img width="204" height="67" alt="ArrayGet" src="https://github.com/user-attachments/assets/5b823cd5-9235-4cab-b9f3-7ca3554650a8" />
+
+Gets the element at integer input index for the input array
+
+# Array Length
+
+<img width="205" height="46" alt="ArrayLength" src="https://github.com/user-attachments/assets/f7642b20-a065-4d31-8b20-068d557c21a0" />
+
+Gets the length of the input array
+
+# Array Push
+
+<img width="190" height="111" alt="ArrayPush" src="https://github.com/user-attachments/assets/2bd325fc-99d3-4b50-a387-5e32cb835ff5" />
+
+Pushes the input element into the end of the input array
+
+# Set Debug Level
+
+<img width="189" height="68" alt="SetDebugLevel" src="https://github.com/user-attachments/assets/8ab21859-aca0-42cb-8758-8877c09f2677" />
+
+Outputs debug information to the console if the input debug level is greater than 0
+
+# Sound Data
+
+<img width="139" height="55" alt="SoundData" src="https://github.com/user-attachments/assets/3c348ccb-e12e-43cb-847c-7c96b2875c46" />
+
+By clicking on the blue box, you can select which sound data the node will output. You can only choose sound data if you've added that data in the sound data menu
+
+# Play Sound
+
+<img width="289" height="94" alt="PlaySound" src="https://github.com/user-attachments/assets/4bf551f1-bd9b-4bbb-9a38-78d8d8cb3dc9" />
+
+Plays the input sound
+
+# Cache Variable
+
+<img width="303" height="130" alt="CacheVariable" src="https://github.com/user-attachments/assets/661234cc-e712-475a-a38c-694e6625d99c" />
+
+Caches the input variable. This means that it will always output that variable until it receives a flush cache input. This is useful for saving data and optimizing your code by not constantly running the same code to get the same value
+
+# Flush Cache
+
+<img width="246" height="103" alt="FlushCache" src="https://github.com/user-attachments/assets/1586e66e-bccc-4374-93df-64518c5c1c86" />
+
+Used to flush a cache. Will only flush a cache when the code flow runs the node. This means that the cache will try to get a new variable when it runs again
+
+# Merge Flush
+
+
+<img width="390" height="92" alt="MergeFlush" src="https://github.com/user-attachments/assets/e0ee11f4-14f9-4dc6-902c-da4f41e678f2" />
+
+Used to merge flush caches. Useful if you want multiple different flush caches to flush a cache variable.
