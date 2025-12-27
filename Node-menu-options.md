@@ -292,3 +292,83 @@ Takes in two input integers and compares them based on the option chosen in the 
 
 If the input boolean is true when the code execution reaches the while loop, then it will run the code in the loop body output. When the code in the loop body output finishes, the code execution will go back to the while loop block and check the boolean again. This will repeat until the boolean is false, and the code execution will continue on the completed branch
 
+# And
+
+<img width="212" height="66" alt="And" src="https://github.com/user-attachments/assets/0ae34dc2-fbce-46f6-9135-dc1d750fbb78" />
+
+Outputs true if the first input boolean and the second input boolean is true and false otherwise
+
+# Or
+
+<img width="209" height="69" alt="Or" src="https://github.com/user-attachments/assets/6b40b688-206e-4f8c-ba38-949a5ab444bb" />
+
+Outputs true if either the first input boolean or second input boolean is true and false otherwise
+
+# Not
+
+<img width="216" height="48" alt="Not" src="https://github.com/user-attachments/assets/6ca162a2-8028-4187-aaf3-9e74c49fdeba" />
+
+Outputs true if the input boolean is false and false otherwise
+
+# Is RValue Defined
+
+<img width="207" height="50" alt="IsRValueDefined" src="https://github.com/user-attachments/assets/3816acd8-4b23-492c-a484-6916d5c23200" />
+
+Outputs true if the input RValue isn't undefined and false otherwise
+
+# Ternary Operator
+
+<img width="203" height="106" alt="TernaryOperator" src="https://github.com/user-attachments/assets/32debeff-3b4b-46e0-b23d-713a830ec72b" />
+
+If the boolean is true, then the ternary operator will output the value in the true input. Otherwise, it will output the value in the false input
+
+# Merge Code Flow
+
+<img width="189" height="66" alt="MergeCodeFLow" src="https://github.com/user-attachments/assets/2e976ca0-ff35-4a2d-94b7-7330d83af63c" />
+
+Takes two input code flows and merges them into one output. Useful for when you have branching code flows from if/while nodes and need to merge them together to run the same code
+
+# String
+
+<img width="232" height="55" alt="String" src="https://github.com/user-attachments/assets/1f986604-55e0-4d4d-a985-45a0286f3d04" />
+
+Outputs the string typed into the input box
+
+# Print
+
+<img width="195" height="68" alt="Print" src="https://github.com/user-attachments/assets/09bbd0f7-f03d-42b9-b3ee-a08eb00312f2" />
+
+Prints the input string to the console. Useful for debugging
+
+# Type Cast
+
+<img width="216" height="71" alt="Typecast" src="https://github.com/user-attachments/assets/89a837b5-b5f2-4060-867b-49d699bc89ce" />
+
+Typecasts the input variable into the output variable type. Useful for converting the value stored in the RValue into the correct type
+
+# Append String
+
+<img width="202" height="64" alt="AppendString" src="https://github.com/user-attachments/assets/6523a378-4e83-4ea6-b39f-5f132bb2221e" />
+
+Outputs a string with the second input string appended after the first input string
+
+# Asset Get Index
+
+<img width="205" height="52" alt="AssetGetIndex" src="https://github.com/user-attachments/assets/ada96ea9-a9fe-4c44-8a8e-0990876e0701" />
+
+Gets the Gamemaker index of the asset name from the input string. Useful if you want to get the sprite index to set for a projectile
+
+# Apply Buff
+
+<img width="389" height="105" alt="ApplyBuff" src="https://github.com/user-attachments/assets/69e5ec89-39fa-49d1-a246-9e12a92ff2c6" />
+
+## Input
+
+Code input means that this node will execute after the previous code output has finished
+
+Buff input is how it knows which buff to apply
+
+Stacks input is how many stacks of the buff it will apply
+
+Timer input is how long the buff will last
+
